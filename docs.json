@@ -1,12 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Acme Coffee API",
+  "name": "Acme Coffee Orders API",
   "colors": { "primary": "#16A34A", "light": "#07C983", "dark": "#15803D" },
   "navigation": {
     "groups": [
-      { "group": "Overview", "pages": ["index"] },
-      { "group": "Endpoints", "openapi": "api-reference/openapi.json" }
+      { "group": "Orders API", "pages": ["index", "create-order"] }
     ]
   }
 }
